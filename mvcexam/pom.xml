@@ -16,7 +16,7 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
-    <spring.version>7.0.11</spring.version>
+    <spring.version>7.1.0</spring.version>
   </properties>
 
   <dependencies>
